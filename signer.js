@@ -70,6 +70,7 @@ const signer = {
       "set signing key persistently (set to empty string to remove current value; prefer stdin/env to avoid shell history leaks)",
     );
     app.commander.command("reveal-signing-key")
+      .alias("rsk")
       .description("reveal the app's signing key")
       .option(
         "-y, --yes",
